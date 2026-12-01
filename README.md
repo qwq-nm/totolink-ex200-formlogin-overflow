@@ -99,3 +99,24 @@ Liu Puzhennan (@qwq-nm), Chen Hui.
 This advisory is published for defensive purposes. The proof of concept only
 demonstrates a denial of service against a device you own or are authorized to test.
 Do not use it against third-party systems.
+
+## Figures
+
+Official vendor / product / version pages (captured 2026-11-30):
+
+![Figure 1](evidence/vendor-01-global-home.png)
+
+*Figure 1 — TOTOLINK官网-全球首页.*
+
+![Figure 2](evidence/vendor-02-ex200-product.png)
+
+*Figure 2 — TOTOLINK越南官网-EX200产品页.*
+
+![Figure 3](evidence/vendor-03-support-download.png)
+
+*Figure 3 — TOTOLINK越南官网-EX200支持下载页-版本VN_V5.*
+
+![Figure 4](evidence/vendor-04-download-center.png)
+
+*Figure 4 — TOTOLINK越南官网-下载中心-EX200.*
+
